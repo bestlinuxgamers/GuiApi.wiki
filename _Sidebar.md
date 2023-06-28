@@ -1,5 +1,5 @@
-[Home](Home.md)
+[Home](Home)
 
 ---
 
-[Implementation](Implementation.md)
+[Implementation](Implementation)
